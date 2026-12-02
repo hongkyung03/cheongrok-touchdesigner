@@ -1,0 +1,14 @@
+# audio (copyrighted song is not distributed)
+*.mp3
+*.wav
+# TouchDesigner auto-backups / incremental saves
+Backup/
+*.[0-9].toe
+*.[0-9][0-9].toe
+# renders
+renders/
+*.mov
+*.mp4
+# OS
+.DS_Store
+Thumbs.db
